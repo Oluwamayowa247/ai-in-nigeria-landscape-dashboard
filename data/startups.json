@@ -1,0 +1,222 @@
+[
+  {
+    "slug": "termii",
+    "name": "Termii",
+    "sector": "Fintech infrastructure",
+    "base": "Lagos",
+    "what": "AI-native reliability infrastructure that keeps logins, payments, OTPs and fraud alerts from failing.",
+    "proof": "Described by Y Combinator as \"AI-native reliability infrastructure\".",
+    "website": "https://termii.com",
+    "logo": "/assets/logos/termii.svg",
+    "page": 25
+  },
+  {
+    "slug": "awarri",
+    "name": "Awarri",
+    "sector": "Language AI",
+    "base": "Lagos",
+    "what": "Building N-ATLAS, Nigeria's first government-backed multilingual LLM (Yoruba, Hausa, Igbo, Nigerian English).",
+    "proof": "Government-backed foundational model.",
+    "website": "https://awarri.com",
+    "logo": "/assets/logos/awarri.png",
+    "page": 25
+  },
+  {
+    "slug": "terra-industries",
+    "name": "Terra Industries",
+    "sector": "Defence & security",
+    "base": "Nigeria (founded 2024)",
+    "what": "AI-powered autonomous drones, interceptor UAVs and sentry towers.",
+    "proof": "Protects ~$11B of infrastructure across 8 African countries and Canada; 70%+ of components sourced in Africa.",
+    "website": "https://www.terraindustries.co",
+    "logo": "/assets/logos/terra.svg",
+    "page": 26
+  },
+  {
+    "slug": "rulebase",
+    "name": "Rulebase",
+    "sector": "Compliance",
+    "base": "Nigeria / London",
+    "what": "AI \"coworkers\" for compliance monitoring, disputes and QA at banks and fintechs.",
+    "proof": "Reviews 100% of customer interactions vs the 3–5% humans can.",
+    "website": "https://rulebase.co",
+    "logo": "/assets/logos/rulebase.svg",
+    "page": 26
+  },
+  {
+    "slug": "okeymeta",
+    "name": "OkeyMeta",
+    "sector": "AI infrastructure",
+    "base": "Osogbo, Osun",
+    "what": "OkeyAI, a multimodal model for text, images and code, built by a self-taught teenage founder.",
+    "proof": "Close to 8,000 developers use its API; started with ~₦2.7M.",
+    "website": "https://okeymeta.com.ng",
+    "logo": "/assets/logos/okeymeta.ico",
+    "page": 26
+  },
+  {
+    "slug": "datalens-africa",
+    "name": "Datalens Africa",
+    "sector": "AI infrastructure",
+    "base": "Nigeria",
+    "what": "Human-in-the-loop data annotation in Hausa, Yoruba, Igbo, Swahili and more.",
+    "proof": "2026 AI Talent Network aims to train 3,000+ annotators; in NVIDIA Inception.",
+    "website": "https://datalens.africa",
+    "logo": "/assets/logos/datalens.png",
+    "page": 26
+  },
+  {
+    "slug": "xara-ai",
+    "name": "Xara AI",
+    "sector": "Fintech",
+    "base": "Nigeria",
+    "what": "Turns WhatsApp into a conversational banking interface across 50+ banks and fintechs.",
+    "proof": "45,000 users and ~₦8B processed in ten months, organically.",
+    "website": "https://usexara.ai",
+    "logo": "/assets/logos/xara.ico",
+    "page": 27
+  },
+  {
+    "slug": "ubenwa",
+    "name": "Ubenwa",
+    "sector": "Health",
+    "base": "Canada (trials in Enugu)",
+    "what": "Detects birth asphyxia from the sound of an infant's cry.",
+    "proof": "Clinical trials at Enugu State University Teaching Hospital; peer-reviewed research.",
+    "website": "https://ubenwa.ai",
+    "logo": "/assets/logos/ubenwa.png",
+    "page": 27
+  },
+  {
+    "slug": "rxall",
+    "name": "RxAll",
+    "sector": "Health",
+    "base": "Lagos",
+    "what": "RxScanner: handheld AI + spectroscopy that authenticates drugs in seconds.",
+    "proof": "Protects 5,000+ pharmacies in Nigeria, Kenya and Uganda.",
+    "website": "https://rxall.net",
+    "logo": "/assets/logos/rxall.svg",
+    "page": 27
+  },
+  {
+    "slug": "xolani-health",
+    "name": "Xolani Health",
+    "sector": "Health",
+    "base": "Abuja",
+    "what": "XolaNets models detect disease from X-rays and other medical images.",
+    "proof": "Xolani Bridge links hospitals with a global radiologist network.",
+    "website": "https://xolanihealth.com",
+    "logo": "/assets/logos/xolani.png",
+    "page": 27
+  },
+  {
+    "slug": "curacel",
+    "name": "Curacel",
+    "sector": "Insurance",
+    "base": "Lagos",
+    "what": "AI fraud detection and claims processing for insurers across Africa.",
+    "proof": "Funded, scaled and close to category-defining in African insurtech.",
+    "website": "https://curacel.co",
+    "logo": "/assets/logos/curacel.png",
+    "page": 28
+  },
+  {
+    "slug": "autogon-ai",
+    "name": "Autogon AI",
+    "sector": "No-code AI",
+    "base": "Nigeria",
+    "what": "No-code platform to build predictive, generative and computer-vision models.",
+    "proof": "Lets companies without engineering teams ship AI products.",
+    "website": "https://autogon.ai",
+    "logo": null,
+    "page": 28
+  },
+  {
+    "slug": "breni",
+    "name": "Breni",
+    "sector": "Education",
+    "base": "Kano",
+    "what": "Adaptive learning app supporting Hausa, English, French and Spanish.",
+    "proof": "3,000+ users in 20+ countries within three months; ~90% outside Nigeria.",
+    "website": "https://breni.xyz",
+    "logo": "/assets/logos/breni.png",
+    "page": 28
+  },
+  {
+    "slug": "rana-energy",
+    "name": "Rana Energy",
+    "sector": "Energy",
+    "base": "Nigeria (founded 2023)",
+    "what": "AI-managed \"Clean Energy-as-a-Service\" via a Virtual Solar Network.",
+    "proof": "1.3 MW deployed at 99.9% uptime; $3M pre-seed.",
+    "website": "https://ranaenergy.io",
+    "logo": "/assets/logos/rana.png",
+    "page": 28
+  },
+  {
+    "slug": "cybervergent",
+    "name": "Cybervergent",
+    "sector": "Cybersecurity",
+    "base": "Lagos",
+    "what": "AI-native platform unifying compliance, risk, audit and data security.",
+    "proof": "$3M seed in 2026; expanded to Kenya, Ghana and South Africa.",
+    "website": "https://cybervergent.com",
+    "logo": "/assets/logos/cybervergent.png",
+    "page": 28
+  },
+  {
+    "slug": "mycover-ai",
+    "name": "MyCover.ai",
+    "sector": "Insurance",
+    "base": "Lagos",
+    "what": "Open-insurance API/SDK with AI fraud detection and claims across 30+ products.",
+    "proof": "Over $1M in gross written premiums.",
+    "website": "https://mycover.ai",
+    "logo": "/assets/logos/mycover.ico",
+    "page": 29
+  },
+  {
+    "slug": "intron-health",
+    "name": "Intron Health",
+    "sector": "Health",
+    "base": "Nigeria",
+    "what": "Speech recognition trained on African accents for clinical record-keeping.",
+    "proof": "Grounded in published research.",
+    "website": "https://intron.io",
+    "logo": "/assets/logos/intron.png",
+    "page": 29
+  },
+  {
+    "slug": "nextwear-technologies",
+    "name": "Nextwear Technologies",
+    "sector": "Health",
+    "base": "Nigeria",
+    "what": "Smart clothing with sensors and AI, including breast-cancer detection.",
+    "proof": "Nigeria's first wearable-technology company.",
+    "website": "https://www.nextweartech.net",
+    "logo": "/assets/logos/nextwear.png",
+    "page": 29
+  },
+  {
+    "slug": "yarngpt",
+    "name": "YarnGPT",
+    "sector": "Language AI",
+    "base": "Lagos (UNILAG)",
+    "what": "Text-to-speech in Nigerian-accented English and local languages.",
+    "proof": "Open weights other developers can build on.",
+    "website": "https://yarngpt.ai",
+    "logo": "/assets/logos/yarngpt.svg",
+    "page": 29
+  },
+  {
+    "slug": "reforest-ai",
+    "name": "Reforest AI",
+    "sector": "Climate",
+    "base": "Port Harcourt",
+    "what": "Solar-powered, offline forest monitor that hears chainsaws and axes.",
+    "proof": "Top honours at the 2025 Slingshot Challenge (2,700+ entries, 96 countries).",
+    "website": null,
+    "logo": null,
+    "page": 30
+  }
+]

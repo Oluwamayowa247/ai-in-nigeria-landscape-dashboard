@@ -1,0 +1,22 @@
+[
+  {
+    "stage": "Active use",
+    "pct": 72.8,
+    "n": 190
+  },
+  {
+    "stage": "Experimenting / piloting",
+    "pct": 15.7,
+    "n": 41
+  },
+  {
+    "stage": "Planning within 12 months",
+    "pct": 4.2,
+    "n": 11
+  },
+  {
+    "stage": "No current plans",
+    "pct": 7.3,
+    "n": 19
+  }
+]

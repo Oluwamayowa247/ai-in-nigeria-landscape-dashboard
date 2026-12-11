@@ -1,0 +1,50 @@
+[
+  {
+    "tool": "Chatbots / virtual assistants",
+    "n": 197,
+    "pct_all": 75.5,
+    "pct_active": 85.3
+  },
+  {
+    "tool": "Generative AI for writing, coding or content",
+    "n": 146,
+    "pct_all": 55.9,
+    "pct_active": 63.2
+  },
+  {
+    "tool": "Data analytics / business intelligence",
+    "n": 65,
+    "pct_all": 24.9,
+    "pct_active": 28.1
+  },
+  {
+    "tool": "Fraud detection / risk scoring",
+    "n": 40,
+    "pct_all": 15.3,
+    "pct_active": 17.3
+  },
+  {
+    "tool": "Process automation (RPA)",
+    "n": 34,
+    "pct_all": 13.0,
+    "pct_active": 14.7
+  },
+  {
+    "tool": "Computer vision / image recognition",
+    "n": 27,
+    "pct_all": 10.3,
+    "pct_active": 11.7
+  },
+  {
+    "tool": "Natural language processing",
+    "n": 27,
+    "pct_all": 10.3,
+    "pct_active": 11.7
+  },
+  {
+    "tool": "Predictive analytics",
+    "n": 20,
+    "pct_all": 7.7,
+    "pct_active": 8.7
+  }
+]

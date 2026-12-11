@@ -1,0 +1,27 @@
+/* Page frame for the standalone site. The dashboard's own look lives in ng.css. */
+:root {
+  --color-fg: #10122B;
+  --font-anthropic-sans: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --color-fg: #F2F3FA; }
+  body { background: #09091A; }
+}
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #FFFFFF; -webkit-font-smoothing: antialiased; }
+
+.dash-skeleton { position: relative; min-height: 120px; border-radius: 12px; background: var(--ng-soft, #F5F6FA); }
+@media (prefers-reduced-motion: no-preference) {
+  .dash-skeleton { animation: ng-pulse 1.2s ease-in-out infinite alternate; }
+  @keyframes ng-pulse { from { opacity: 1; } to { opacity: 0.55; } }
+}
+
+.dash-select {
+  font: inherit; font-size: 14px; color: var(--color-fg); background-color: var(--color-panel);
+  border: 1px solid var(--color-border-line); border-radius: 999px; padding: 8px 34px 8px 14px; cursor: pointer;
+  appearance: none; -webkit-appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position: calc(100% - 18px) 55%, calc(100% - 13px) 55%;
+  background-size: 5px 5px, 5px 5px; background-repeat: no-repeat;
+}

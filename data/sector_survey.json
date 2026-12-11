@@ -1,0 +1,56 @@
+[
+  {
+    "sector": "Technology / Software",
+    "n": 64,
+    "rate": 92.2,
+    "tools": 2.67
+  },
+  {
+    "sector": "Fintech / Financial services",
+    "n": 42,
+    "rate": 95.2,
+    "tools": 2.62
+  },
+  {
+    "sector": "Agriculture / Agritech",
+    "n": 17,
+    "rate": 82.4,
+    "tools": 1.94
+  },
+  {
+    "sector": "Education / Edtech",
+    "n": 29,
+    "rate": 93.1,
+    "tools": 1.9
+  },
+  {
+    "sector": "Telecommunications",
+    "n": 10,
+    "rate": 90.0,
+    "tools": 1.9
+  },
+  {
+    "sector": "Research / Academia",
+    "n": 22,
+    "rate": 95.5,
+    "tools": 1.82
+  },
+  {
+    "sector": "Government / Public sector",
+    "n": 8,
+    "rate": 62.5,
+    "tools": 1.75
+  },
+  {
+    "sector": "Retail / E-commerce",
+    "n": 14,
+    "rate": 71.4,
+    "tools": 1.64
+  },
+  {
+    "sector": "Health / Healthtech",
+    "n": 18,
+    "rate": 77.8,
+    "tools": 1.22
+  }
+]

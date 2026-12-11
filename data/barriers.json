@@ -1,0 +1,42 @@
+[
+  {
+    "barrier": "Cost of AI tools or infrastructure",
+    "n": 158,
+    "pct": 60.5
+  },
+  {
+    "barrier": "Lack of skilled AI talent",
+    "n": 67,
+    "pct": 25.7
+  },
+  {
+    "barrier": "Poor internet or power infrastructure",
+    "n": 50,
+    "pct": 19.2
+  },
+  {
+    "barrier": "Poor data quality or availability",
+    "n": 46,
+    "pct": 17.6
+  },
+  {
+    "barrier": "Cybersecurity or data privacy concerns",
+    "n": 46,
+    "pct": 17.6
+  },
+  {
+    "barrier": "Unclear return on investment",
+    "n": 30,
+    "pct": 11.5
+  },
+  {
+    "barrier": "No significant barrier",
+    "n": 22,
+    "pct": 8.4
+  },
+  {
+    "barrier": "Regulatory uncertainty",
+    "n": 17,
+    "pct": 6.5
+  }
+]

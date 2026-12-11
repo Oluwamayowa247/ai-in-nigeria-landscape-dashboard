@@ -1,0 +1,149 @@
+[
+  {
+    "metric": "responses",
+    "label": "Survey responses",
+    "value": 261,
+    "unit": "",
+    "page": 12
+  },
+  {
+    "metric": "active_users_pct",
+    "label": "Active AI users",
+    "value": 72.8,
+    "unit": "%",
+    "page": 12
+  },
+  {
+    "metric": "active_or_pilot_pct",
+    "label": "Active or piloting",
+    "value": 88.5,
+    "unit": "%",
+    "page": 12
+  },
+  {
+    "metric": "optimism",
+    "label": "Average optimism (out of 5)",
+    "value": 4.05,
+    "unit": "",
+    "page": 17
+  },
+  {
+    "metric": "optimism_4_5_pct",
+    "label": "Optimism score of 4 or 5",
+    "value": 77,
+    "unit": "%",
+    "page": 17
+  },
+  {
+    "metric": "ndpa_aware_pct",
+    "label": "At least aware of policy / NDPA",
+    "value": 78.5,
+    "unit": "%",
+    "page": 12
+  },
+  {
+    "metric": "cost_barrier_pct",
+    "label": "Cite cost as a barrier",
+    "value": 60.5,
+    "unit": "%",
+    "page": 16
+  },
+  {
+    "metric": "free_tools_pct",
+    "label": "Spend nothing / free tools only",
+    "value": 37.9,
+    "unit": "%",
+    "page": 12
+  },
+  {
+    "metric": "oxford_rank_2025",
+    "label": "Oxford Government AI Readiness rank (2025)",
+    "value": 72,
+    "unit": "",
+    "page": 34
+  },
+  {
+    "metric": "oxford_rank_2022",
+    "label": "Oxford Government AI Readiness rank (2022)",
+    "value": 141,
+    "unit": "",
+    "page": 34
+  },
+  {
+    "metric": "africa_rank",
+    "label": "Rank in Africa, government AI readiness",
+    "value": 4,
+    "unit": "",
+    "page": 7
+  },
+  {
+    "metric": "unesco_ram",
+    "label": "UNESCO RAM readiness score (out of 100)",
+    "value": 47.9,
+    "unit": "",
+    "page": 35
+  },
+  {
+    "metric": "enterprise_adoption_pct",
+    "label": "Organisations in active AI use (Cybernews AI Adoption Index)",
+    "value": 7,
+    "unit": "%",
+    "page": 36
+  },
+  {
+    "metric": "oecd_adoption_pct",
+    "label": "OECD production-level business AI adoption, 2025",
+    "value": 20.2,
+    "unit": "%",
+    "page": 32
+  },
+  {
+    "metric": "informal_workers_pct",
+    "label": "Workers in the informal economy",
+    "value": 93,
+    "unit": "%",
+    "page": 22
+  },
+  {
+    "metric": "nin_holders_m",
+    "label": "People issued a National Identification Number (millions)",
+    "value": 100,
+    "unit": "M",
+    "page": 23
+  },
+  {
+    "metric": "wjp_rank",
+    "label": "World Justice Project Rule of Law rank (of 142)",
+    "value": 120,
+    "unit": "",
+    "page": 22
+  },
+  {
+    "metric": "aiin_hubs",
+    "label": "AIiN community hubs",
+    "value": 40,
+    "unit": "+",
+    "page": 134
+  },
+  {
+    "metric": "aiin_student",
+    "label": "AIiN student communities",
+    "value": 23,
+    "unit": "+",
+    "page": 134
+  },
+  {
+    "metric": "startups_2025_funding_pct",
+    "label": "Startups citing funding as primary challenge (2025)",
+    "value": 84,
+    "unit": "%",
+    "page": 14
+  },
+  {
+    "metric": "startups_2025_talent_pct",
+    "label": "Startups citing talent acquisition (2025)",
+    "value": 54,
+    "unit": "%",
+    "page": 14
+  }
+]

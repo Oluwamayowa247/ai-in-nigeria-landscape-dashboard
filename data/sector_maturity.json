@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "sector": "Financial services",
+    "readiness": 4,
+    "adoption": 4,
+    "maturity": 4,
+    "level": "Advanced",
+    "note": "Machine learning is standard for credit scoring, fraud detection and transaction monitoring; insurance and mortgages lag."
+  },
+  {
+    "rank": 2,
+    "sector": "Technology",
+    "readiness": 4,
+    "adoption": 3,
+    "maturity": 3,
+    "level": "Developing",
+    "note": "Telcos run predictive AI on networks; scaling is held back by cloud costs and ML engineers lost to global employers."
+  },
+  {
+    "rank": 3,
+    "sector": "Health",
+    "readiness": 3,
+    "adoption": 2,
+    "maturity": 2,
+    "level": "Emerging",
+    "note": "Champion-led by startups and partners such as the Gates-backed Nigeria AI Scaling Hub; constrained by power and undigitised records."
+  },
+  {
+    "rank": 4,
+    "sector": "Agriculture",
+    "readiness": 2,
+    "adoption": 2,
+    "maturity": 1,
+    "level": "Early",
+    "note": "High readiness among agritech intermediaries, low adoption among smallholder farmers."
+  },
+  {
+    "rank": 5,
+    "sector": "Education",
+    "readiness": 2,
+    "adoption": 2,
+    "maturity": 1,
+    "level": "Exploratory",
+    "note": "Private edtech (e.g. uLesson) innovates; public schools lack computers, power and internet."
+  }
+]

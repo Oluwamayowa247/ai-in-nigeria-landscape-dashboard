@@ -1,0 +1,26 @@
+[
+  {
+    "pair": "Cost + lack of skilled talent",
+    "pct": 12.3
+  },
+  {
+    "pair": "Cost + poor internet or power",
+    "pct": 8.8
+  },
+  {
+    "pair": "Cost + cybersecurity / privacy",
+    "pct": 7.7
+  },
+  {
+    "pair": "Cost + poor data quality",
+    "pct": 6.5
+  },
+  {
+    "pair": "Cost + unclear ROI",
+    "pct": 5.0
+  },
+  {
+    "pair": "Poor data quality + unclear ROI",
+    "pct": 4.2
+  }
+]

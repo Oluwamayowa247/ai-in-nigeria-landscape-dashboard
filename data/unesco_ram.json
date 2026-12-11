@@ -1,0 +1,34 @@
+[
+  {
+    "dimension": "Governance",
+    "score": 62
+  },
+  {
+    "dimension": "Education & skills",
+    "score": 56
+  },
+  {
+    "dimension": "Ethics",
+    "score": 55
+  },
+  {
+    "dimension": "Economy",
+    "score": 48
+  },
+  {
+    "dimension": "Research & innovation",
+    "score": 46
+  },
+  {
+    "dimension": "Societal & cultural impact",
+    "score": 46
+  },
+  {
+    "dimension": "Regulation",
+    "score": 44
+  },
+  {
+    "dimension": "Infrastructure",
+    "score": 38
+  }
+]

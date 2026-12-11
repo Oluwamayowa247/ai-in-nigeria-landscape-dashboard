@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nigeria AI Landscape Report 2026 | Dashboard</title>
+<meta name="description" content="The Nigeria AI Landscape Report 2026 as an interactive dashboard: survey findings, sector and state maturity, startups to watch, and Nigeria's global AI readiness.">
+<meta property="og:title" content="Nigeria AI Landscape Report 2026 | Dashboard">
+<meta property="og:description" content="AI in Nigeria is broad, but shallow. Explore the survey, the states, and the startups to watch.">
+<meta property="og:image" content="/assets/brand/aiin-compact.png">
+<meta name="theme-color" content="#110D45">
+<link rel="icon" type="image/png" href="/assets/brand/aiin-compact.png">
+<link rel="preload" href="/assets/fonts/figtree.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/assets/base.css">
+<link rel="stylesheet" href="/assets/ng.css">
+</head>
+<body>
+<div id="dash-root">
+<span class="ng-probe" aria-hidden="true"></span>
+<div class="ng">
+  <header class="ng-top">
+    <div class="ng-wrap ng-top-in">
+      <div class="ng-brand">
+        <img src="/assets/brand/aiin-compact.png" alt="AI in Nigeria" width="101" height="52">
+        <span class="ng-brand-sub">Landscape Report 2026<br>3rd edition</span>
+      </div>
+      <nav class="ng-tabs" role="tablist" aria-label="Dashboard sections">
+        <button class="ng-tab is-on" role="tab" type="button" id="tab-overview" data-tab="overview" aria-controls="overview" aria-selected="true">Overview</button>
+        <button class="ng-tab" role="tab" type="button" id="tab-survey" data-tab="survey" aria-controls="survey" aria-selected="false" tabindex="-1">Survey</button>
+        <button class="ng-tab" role="tab" type="button" id="tab-sectors" data-tab="sectors" aria-controls="sectors" aria-selected="false" tabindex="-1">Sectors</button>
+        <button class="ng-tab" role="tab" type="button" id="tab-states" data-tab="states" aria-controls="states" aria-selected="false" tabindex="-1">States</button>
+        <button class="ng-tab" role="tab" type="button" id="tab-startups" data-tab="startups" aria-controls="startups" aria-selected="false" tabindex="-1">Startups</button>
+        <button class="ng-tab" role="tab" type="button" id="tab-context" data-tab="context" aria-controls="context" aria-selected="false" tabindex="-1">Global context</button>
+      </nav>
+      <div class="ng-theme" role="group" aria-label="Colour theme">
+        <button class="ng-theme-btn" type="button" data-theme="light" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Light</span></button>
+        <button class="ng-theme-btn" type="button" data-theme="dark" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg><span>Dark</span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- OVERVIEW -->
+  <section class="ng-panel" id="overview" role="tabpanel" aria-labelledby="tab-overview">
+    <div class="ng-hero">
+      <div class="ng-wrap ng-hero-in">
+        <div>
+          <h1>AI in Nigeria is broad, but shallow.</h1>
+          <p class="ng-hero-lede">Most people we surveyed already use AI. Few pay for it, and fewer use anything beyond a chat assistant. Policy readiness is climbing faster than real adoption.</p>
+          <ul class="ng-tags">
+            <li><span><b data-draw="kpi" data-k="responses" data-source="headline" data-field="value" data-where="metric=responses">—</b> people surveyed</span></li>
+            <li>36 states + FCT</li>
+            <li>Fieldwork 21 Apr – 5 Jul 2026</li>
+          </ul>
+          <div class="ng-hero-acts">
+            <button class="ng-btn ng-btn-light" type="button" data-goto="states">Explore the states <svg class="ng-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <button class="ng-btn ng-btn-ghost" type="button" data-goto="startups">Startups to watch</button>
+          </div>
+        </div>
+        <figure class="ng-hero-fig" id="hero-journey" data-embeddable>
+          <div class="ng-chart dash-skeleton" data-draw="hero-bars" data-source="adoption_stage"></div>
+          <figcaption>Where respondents are on their AI journey</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="ng-wrap">
+      <div class="ng-strip ng-strip-lift" id="landscape-strip" data-embeddable>
+        <div class="ng-strip-cell"><b class="ng-strip-big" data-draw="kpi" data-k="active_or_pilot_pct" data-source="headline" data-field="value" data-where="metric=active_or_pilot_pct">—</b><span>Use or pilot AI</span><small><span data-draw="kpi" data-k="active_users_pct" data-source="headline" data-field="value" data-where="metric=active_users_pct">—</span> past the pilot stage</small></div>
+        <div class="ng-strip-cell"><b class="ng-strip-big" data-draw="st-scored" data-source="state_summary" data-row="0" data-field="scored">—</b><span>States scored</span><small>36 states + FCT profiled</small></div>
+        <div class="ng-strip-cell"><b class="ng-strip-big" data-draw="map-companies-n" data-source="map_totals" data-row="0" data-field="companies">—</b><span>AI companies</span><small>on the startup map</small></div>
+        <div class="ng-strip-cell"><b class="ng-strip-big">#<span data-draw="kpi" data-k="oxford_rank_2025" data-source="headline" data-field="value" data-where="metric=oxford_rank_2025">—</span></b><span>Global readiness rank</span><small><span class="ng-up">up <span data-draw="oxford-change" data-source="oxford_change">—</span></span> places since 2022</small></div>
+      </div>
+
+      <section class="ng-sec" id="findings">
+        <div class="ng-sec-head">
+          <div><h2>What the survey found</h2><p>Three numbers that frame Nigeria’s AI moment.</p></div>
+          <button class="ng-btn" type="button" data-goto="survey">See the full survey <svg class="ng-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+        <div class="ng-tiles">
+          <article class="ng-ftile is-iris" id="find-broad" data-embeddable>
+            <h3>Adoption is broad</h3>
+            <p><b data-draw="kpi" data-k="active_or_pilot_pct" data-source="headline" data-field="value" data-where="metric=active_or_pilot_pct">—</b> of respondents use or pilot AI, and most of them are already past the pilot stage.</p>
+            <span class="ng-wm" aria-hidden="true" data-draw="kpi" data-k="active_or_pilot_pct" data-source="headline" data-field="value" data-where="metric=active_or_pilot_pct">—</span>
+          </article>
+          <article class="ng-ftile is-magenta" id="find-shallow" data-embeddable>
+            <h3>But it is shallow</h3>
+            <p><b data-draw="top-tool-pct" data-source="tools" data-field="pct_all">—</b> use general chat assistants. Specialised tools for analytics, vision or automation trail far behind.</p>
+            <span class="ng-wm" aria-hidden="true" data-draw="top-tool-pct" data-source="tools" data-field="pct_all">—</span>
+          </article>
+          <article class="ng-ftile is-blue" id="find-cost" data-embeddable>
+            <h3>Cost is the wall</h3>
+            <p><b data-draw="kpi" data-k="cost_barrier_pct" data-source="headline" data-field="value" data-where="metric=cost_barrier_pct">—</b> say cost holds them back, and <b data-draw="kpi" data-k="free_tools_pct" data-source="headline" data-field="value" data-where="metric=free_tools_pct">—</b> spend nothing on AI at all.</p>
+            <span class="ng-wm" aria-hidden="true" data-draw="kpi" data-k="cost_barrier_pct" data-source="headline" data-field="value" data-where="metric=cost_barrier_pct">—</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="ng-sec" id="states-at-a-glance">
+        <div class="ng-sec-head">
+          <div><h2>Lagos leads. Most states are just starting.</h2><p class="ng-take" style="margin-top:10px"><b data-draw="st-lead-name" data-source="states" data-field="state">—</b> tops the state index with <b data-draw="st-lead-score" data-source="states" data-field="composite">—</b> of 25. <b data-draw="st-found" data-source="state_summary" data-row="0" data-field="foundational">—</b> of <b data-draw="st-scored" data-source="state_summary" data-row="0" data-field="scored">—</b> scored states are still foundational.</p></div>
+          <button class="ng-btn" type="button" data-goto="states">Full state scorecard <svg class="ng-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+        <div class="ng-grid">
+          <div class="ng-card s7" id="find-map" data-embeddable>
+            <h3>AI maturity by state</h3>
+            <p class="ng-cap">Each square is a state, placed roughly where it sits on the map. Darker means more mature. Select one to see its profile.</p>
+            <div class="ng-chart dash-skeleton" data-draw="tilemap" data-source="states"></div>
+          </div>
+          <div class="ng-card s5" id="find-state" data-embeddable>
+            <div class="dash-skeleton" data-draw="state-detail" data-source="states" style="min-height:320px"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="ng-band" id="readiness">
+      <div class="ng-wrap ng-band-in">
+        <div>
+          <h2>Readiness is climbing fast</h2>
+          <p>Nigeria’s rank in the Oxford Government AI Readiness Index, out of 193 countries. Policy is moving ahead of infrastructure, compute and capital.</p>
+          <div class="ng-band-big"><b>#<span data-draw="kpi" data-k="oxford_rank_2025" data-source="headline" data-field="value" data-where="metric=oxford_rank_2025">—</span></b><span class="ng-up">up <span data-draw="oxford-change" data-source="oxford_change">—</span> places since 2022</span></div>
+          <button class="ng-link" type="button" data-goto="context">Nigeria in the world <svg class="ng-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+        <div class="ng-chart dash-skeleton" data-draw="oxford-line" data-h="280" data-source="oxford_rank" style="min-height:280px" id="readiness-chart" data-embeddable></div>
+      </div>
+    </div>
+
+    <div class="ng-wrap">
+      <section class="ng-sec" id="watch-preview">
+        <div class="ng-sec-head">
+          <div><h2>Startups to watch</h2><p>Six of the twenty companies the report picks. Open any of them for its profile.</p></div>
+          <button class="ng-btn" type="button" data-goto="startups"><span>See all <span data-draw="watch-n" data-source="watch_totals" data-row="0" data-field="startups">—</span></span> <svg class="ng-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+        <div class="ng-scards dash-skeleton" data-draw="watch-cards" data-limit="6" data-source="startups" style="min-height:220px"></div>
+      </section>
+    </div>
+  </section>
+
+  <!-- SURVEY -->
+  <section class="ng-panel ng-page" id="survey" role="tabpanel" aria-labelledby="tab-survey" hidden>
+    <div class="ng-phead"><h2>What 261 people told us</h2><p>An indicative sample, not nationally weighted. Use is broad but shallow: general productivity tools dominate, and spending stays low.</p></div>
+    <div class="ng-grid">
+      <div class="ng-card s6" id="card-stage" data-embeddable>
+        <h3>Where people are on the adoption journey</h3>
+        <p class="ng-cap">% of respondents</p>
+        <div class="ng-chart dash-skeleton" data-draw="stack-stage" data-source="adoption_stage"></div>
+      </div>
+      <div class="ng-card s6" id="card-spend" data-embeddable>
+        <h3>Monthly spend on AI</h3>
+        <p class="ng-cap">% of respondents. Darker means more spend.</p>
+        <div class="ng-chart dash-skeleton" data-draw="stack-spend" data-source="spend"></div>
+      </div>
+      <div class="ng-card s6" id="card-tools" data-embeddable>
+        <h3>AI tools in use</h3>
+        <p class="ng-cap">% of all respondents. Hover for the share among active users.</p>
+        <div class="ng-chart dash-skeleton" data-draw="bars-tools" data-source="tools"></div>
+      </div>
+      <div class="ng-card s6" id="card-barriers" data-embeddable>
+        <h3>Barriers to adoption</h3>
+        <p class="ng-cap">% of respondents naming each barrier (more than one allowed)</p>
+        <div class="ng-chart dash-skeleton" data-draw="bars-barriers" data-source="barriers"></div>
+      </div>
+      <div class="ng-card s6" id="card-pairs" data-embeddable>
+        <h3>Barriers that come together</h3>
+        <p class="ng-cap">% of respondents naming both. Cost compounds every other problem.</p>
+        <div class="ng-chart dash-skeleton" data-draw="bars-pairs" data-source="barrier_pairs"></div>
+      </div>
+      <div class="ng-card s6" id="card-ndpa" data-embeddable>
+        <h3>Awareness of the Data Protection Act</h3>
+        <p class="ng-cap">% of respondents, from not aware to fully familiar</p>
+        <div class="ng-chart dash-skeleton" data-draw="stack-ndpa" data-source="ndpa"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTORS -->
+  <section class="ng-panel ng-page" id="sectors" role="tabpanel" aria-labelledby="tab-sectors" hidden>
+    <div class="ng-phead"><h2>Sectors</h2><p>Financial services and technology lead on both adoption and depth of use. Government, retail and health trail.</p></div>
+    <div class="ng-grid">
+      <div class="ng-card s7" id="card-sector-survey" data-embeddable>
+        <h3>Adoption by sector</h3>
+        <p class="ng-cap">From the survey: share of each sector’s respondents who use or pilot AI, and the average number of tool types they use. Small samples (n) need caution.</p>
+        <div class="ng-scroll">
+          <table class="ng-table" data-source="sector_survey" data-row-key="sector" aria-label="Adoption by sector">
+            <thead><tr><th data-field="sector">Sector</th><th data-field="n" class="ng-num">n</th><th data-field="rate">Using or piloting</th><th data-field="tools">Avg. tools</th></tr></thead>
+            <tbody data-draw="sector-survey-body"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="ng-card s5" id="card-sector-maturity" data-embeddable>
+        <h3>Sector maturity ranking</h3>
+        <p class="ng-cap">Expert assessment, each scored 1–5</p>
+        <div class="ng-chart dash-skeleton" data-draw="sector-maturity" data-source="sector_maturity"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATES -->
+  <section class="ng-panel ng-page" id="states" role="tabpanel" aria-labelledby="tab-states" hidden>
+    <div class="ng-phead"><h2>AI across the states</h2><p class="ng-take" style="margin-top:8px"><b data-draw="st-lead-name" data-source="states" data-field="state">—</b> leads the Nigeria AI Index with <b data-draw="st-lead-score" data-source="states" data-field="composite">—</b> of 25. <b data-draw="st-found" data-source="state_summary" data-row="0" data-field="foundational">—</b> of the <b data-draw="st-scored" data-source="state_summary" data-row="0" data-field="scored">—</b> scored states are still foundational, and <b data-draw="st-weak-name" data-source="pillar_avg">—</b> is the weakest pillar.</p></div>
+    <div class="ng-grid">
+      <div class="ng-card s7" id="card-tilemap" data-embeddable>
+        <h3>Maturity map</h3>
+        <p class="ng-cap">Composite score out of 25. Select a state to see its profile.</p>
+        <div class="ng-chart dash-skeleton" data-draw="tilemap" data-source="states"></div>
+      </div>
+      <div class="ng-card s5" id="card-state-detail" data-embeddable>
+        <div class="dash-skeleton" data-draw="state-detail" data-source="states" style="min-height:320px"></div>
+      </div>
+      <div class="ng-card s6" id="card-tiers" data-embeddable>
+        <h3>States by maturity band</h3>
+        <p class="ng-cap">Number of scored states in each band</p>
+        <div class="ng-chart dash-skeleton" data-draw="bars-tiers" data-source="state_tiers"></div>
+      </div>
+      <div class="ng-card s6" id="card-pillars" data-embeddable>
+        <h3>Average score by pillar</h3>
+        <p class="ng-cap">Mean across scored states, out of 5. The weakest is highlighted.</p>
+        <div class="ng-chart dash-skeleton" data-draw="bars-pillars" data-source="pillar_avg"></div>
+      </div>
+      <div class="ng-card s12" id="card-state-table" data-embeddable>
+        <div class="ng-chead">
+          <div><h3>Subnational AI Maturity Scorecard</h3><p class="ng-cap">Five pillars, each scored 1–5. Select a row to see that state’s profile.</p></div>
+          <div class="ng-controls">
+            <input type="search" class="ng-search" id="st-q" placeholder="Find a state" aria-label="Find a state">
+            <select class="dash-select" id="st-zone" aria-label="Geopolitical zone">
+              <option value="">All zones</option>
+              <option>North Central</option><option>North East</option><option>North West</option>
+              <option>South East</option><option>South South</option><option>South West</option>
+            </select>
+            <select class="dash-select" id="st-sort" aria-label="Sort by">
+              <option value="composite">Sort: composite score</option>
+              <option value="talent">Sort: talent</option>
+              <option value="infrastructure">Sort: infrastructure</option>
+              <option value="investment">Sort: investment</option>
+              <option value="regulation">Sort: regulation</option>
+              <option value="adoption">Sort: adoption</option>
+              <option value="state">Sort: name (A–Z)</option>
+            </select>
+          </div>
+        </div>
+        <div class="ng-scroll">
+          <table class="ng-table" data-source="states" data-row-key="state" aria-label="State AI maturity scorecard">
+            <thead><tr><th data-field="state">State</th><th data-field="zone" class="ng-hide-sm">Zone</th><th data-field="talent" class="ng-c">Talent</th><th data-field="infrastructure" class="ng-c">Infra.</th><th data-field="investment" class="ng-c">Invest.</th><th data-field="regulation" class="ng-c">Regul.</th><th data-field="adoption" class="ng-c">Adopt.</th><th data-field="composite">Composite / 25</th></tr></thead>
+            <tbody data-draw="states-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <p class="ng-cap" style="margin-top:16px">Bands follow the report’s map legend. The report’s narrative counts (6, 8, 8 and 13 states) don’t match its scorecard numbers, so this page uses the scorecard. Cross River, Kebbi and Kogi have profiles but no score; “Abuja Metropolis” is listed separately from the FCT. Zones were added for filtering and are not from the report.</p>
+  </section>
+
+  <!-- STARTUPS -->
+  <section class="ng-panel ng-page" id="startups" role="tabpanel" aria-labelledby="tab-startups" hidden>
+    <div class="ng-phead"><h2>Startups</h2><p>The report’s startup map and its editorial watchlist. Many companies appear in more than one sector of the map.</p></div>
+    <div class="ng-strip" id="startup-strip" data-embeddable>
+      <div class="ng-strip-cell"><b class="ng-strip-big" data-draw="map-companies-n" data-source="map_totals" data-row="0" data-field="companies">—</b><span>AI companies</span><small>on the startup map</small></div>
+      <div class="ng-strip-cell"><b class="ng-strip-big" data-draw="map-sectors-n" data-source="map_totals" data-row="0" data-field="sectors">—</b><span>Sectors</span><small>on the startup map</small></div>
+      <div class="ng-strip-cell"><b class="ng-strip-big" data-draw="watch-n" data-source="watch_totals" data-row="0" data-field="startups">—</b><span>Startups to watch</span><small>the report’s picks</small></div>
+      <div class="ng-strip-cell"><b class="ng-strip-big" data-draw="watch-sectors-n" data-source="watch_totals" data-row="0" data-field="sectors">—</b><span>Watchlist sectors</span><small>from health to defence</small></div>
+    </div>
+    <div class="ng-grid">
+      <div class="ng-card s12" id="card-watchlist" data-embeddable>
+        <div class="ng-chead">
+          <div><h3>Startups to watch</h3><p class="ng-cap">The report’s editorial watchlist. Select a startup to open its page.</p></div>
+          <div class="ng-controls">
+            <input type="search" class="ng-search" id="su-q" placeholder="Search startups" aria-label="Search startups">
+            <select class="dash-select" id="su-sector" aria-label="Filter by sector">
+              <option value="">All sectors</option>
+              <option>AI infrastructure</option><option>Climate</option><option>Compliance</option><option>Cybersecurity</option>
+              <option>Defence &amp; security</option><option>Education</option><option>Energy</option><option>Fintech</option>
+              <option>Fintech infrastructure</option><option>Health</option><option>Insurance</option><option>Language AI</option><option>No-code AI</option>
+            </select>
+          </div>
+        </div>
+        <div class="ng-scroll">
+          <table class="ng-table" data-source="startups" data-row-key="name" aria-label="Startups to watch">
+            <thead><tr><th data-field="name">Company</th><th data-field="sector">Sector</th><th data-field="what" class="ng-hide-sm">What they build</th><th data-field="page" class="ng-num ng-hide-sm">Report p.</th><th class="ng-num"><span class="ng-hide-sm">Profile</span></th></tr></thead>
+            <tbody data-draw="watch-body"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="ng-card s7" id="card-map" data-embeddable>
+        <h3>AI companies by sector</h3>
+        <p class="ng-cap">Companies listed in each sector of the startup map. Select a sector to see who is in it.</p>
+        <div class="ng-chart dash-skeleton" data-draw="map-chart" data-source="map_counts"></div>
+        <div class="ng-foot-row">
+          <button class="ng-btn is-quiet" id="map-more" type="button">Show all sectors</button>
+          <button class="ng-btn is-quiet" id="map-less" type="button" hidden>Show top 10</button>
+        </div>
+      </div>
+      <div class="ng-card s5" id="card-map-list" data-embeddable>
+        <div class="dash-skeleton" data-draw="map-list" data-source="startup_map" style="min-height:160px"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ONE STARTUP -->
+  <section class="ng-panel ng-page" id="startup" role="tabpanel" aria-labelledby="tab-startups" hidden>
+    <div class="dash-skeleton" data-draw="startup-page" data-source="startups watch_map" style="min-height:560px"></div>
+  </section>
+
+  <!-- GLOBAL CONTEXT -->
+  <section class="ng-panel ng-page" id="context" role="tabpanel" aria-labelledby="tab-context" hidden>
+    <div class="ng-phead"><h2>Nigeria in the world</h2><p>Nigeria has climbed fast in government readiness rankings, but business adoption lags. Policy is ahead of infrastructure, compute and capital.</p></div>
+    <div class="ng-strip" id="context-strip" data-embeddable>
+      <div class="ng-strip-cell"><b class="ng-strip-big">#<span data-draw="kpi" data-k="africa_rank" data-source="headline" data-field="value" data-where="metric=africa_rank">—</span></b><span>Rank in Africa</span><small>behind Egypt, Kenya and South Africa</small></div>
+      <div class="ng-strip-cell"><b class="ng-strip-big"><span data-draw="kpi" data-k="unesco_ram" data-source="headline" data-field="value" data-where="metric=unesco_ram">—</span><small> / 100</small></b><span>UNESCO readiness</span><small>Readiness Assessment Methodology</small></div>
+      <div class="ng-strip-cell"><b class="ng-strip-big" data-draw="kpi" data-k="enterprise_adoption_pct" data-source="headline" data-field="value" data-where="metric=enterprise_adoption_pct">—</b><span>Firms in active AI use</span><small>near the bottom of the Cybernews index</small></div>
+      <div class="ng-strip-cell"><b class="ng-strip-big" data-draw="kpi" data-k="oecd_adoption_pct" data-source="headline" data-field="value" data-where="metric=oecd_adoption_pct">—</b><span>OECD business adoption</span><small>2025, for comparison</small></div>
+    </div>
+    <div class="ng-grid">
+      <div class="ng-card s6" id="card-oxford" data-embeddable>
+        <h3>Oxford Government AI Readiness Index</h3>
+        <p class="ng-cap">Nigeria’s global rank, of 193 countries. Higher is better.</p>
+        <div class="ng-chart dash-skeleton" data-draw="oxford-line" data-h="250" data-source="oxford_rank" style="min-height:250px"></div>
+      </div>
+      <div class="ng-card s6" id="card-unesco" data-embeddable>
+        <h3>UNESCO readiness by dimension</h3>
+        <p class="ng-cap">Score out of 100. The dashed line marks the overall score.</p>
+        <div class="ng-chart dash-skeleton" data-draw="bars-unesco" data-source="unesco_ram headline"></div>
+      </div>
+      <div class="ng-card s12" id="card-africa" data-embeddable>
+        <h3>Africa AI Readiness Scorecard 2025</h3>
+        <p class="ng-cap">Each pillar from 1 (very low) to 5 (very high), with each country’s global Oxford rank</p>
+        <div class="ng-scroll">
+          <table class="ng-table" data-source="africa_scorecard" data-row-key="country" aria-label="Africa AI readiness scorecard">
+            <thead><tr><th data-field="country">Country</th><th data-field="governance" class="ng-c" title="Governance and policy">Governance</th><th data-field="infrastructure" class="ng-c" title="Infrastructure and compute">Infrastructure</th><th data-field="talent" class="ng-c" title="Talent and skills">Talent</th><th data-field="research" class="ng-c" title="Research and innovation">Research</th><th data-field="investment" class="ng-c" title="Investment and funding">Investment</th><th data-field="enterprise" class="ng-c" title="Enterprise adoption">Enterprise</th><th data-field="overall" class="ng-num">Overall</th><th data-field="oxford_rank" class="ng-num">Oxford</th></tr></thead>
+            <tbody data-draw="africa-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <div class="ng-strip" id="context-strip-2" data-embeddable style="margin-top:16px">
+      <div class="ng-strip-cell"><b class="ng-strip-big" data-draw="kpi" data-k="informal_workers_pct" data-source="headline" data-field="value" data-where="metric=informal_workers_pct">—</b><span>Work in the informal economy</span><small>data most AI models never see</small></div>
+      <div class="ng-strip-cell"><b class="ng-strip-big">~<span data-draw="kpi" data-k="nin_holders_m" data-source="headline" data-field="value" data-where="metric=nin_holders_m">—</span></b><span>Have a National ID Number</span><small>roughly half the population is outside</small></div>
+      <div class="ng-strip-cell"><b class="ng-strip-big"><span data-draw="kpi" data-k="wjp_rank" data-source="headline" data-field="value" data-where="metric=wjp_rank">—</span><small> of 142</small></b><span>Rule of Law rank</span><small>World Justice Project</small></div>
+      <div class="ng-strip-cell"><b class="ng-strip-big" data-draw="kpi" data-k="aiin_hubs" data-source="headline" data-field="value" data-where="metric=aiin_hubs">—</b><span>AI in Nigeria hubs</span><small>plus <b data-draw="kpi" data-k="aiin_student" data-source="headline" data-field="value" data-where="metric=aiin_student">—</b> student communities</small></div>
+    </div>
+  </section>
+
+  <div class="ng-wrap">
+    <details class="ng-about" id="about">
+      <summary>About this data</summary>
+      <ul>
+        <li>Every figure comes from the Nigeria AI Landscape Report 2026 (AI in Nigeria Foundation). Each source in the Sources panel names the report pages it comes from.</li>
+        <li>Survey figures (n = 261, fieldwork 21 Apr – 5 Jul 2026) come from an indicative sample, not a nationally weighted one. Read sector results with small n with caution.</li>
+        <li>A state’s composite score is the sum of its five pillar scores. Maturity bands, pillar averages and startup counts on this page are worked out from the report’s tables.</li>
+        <li>State highlights are short summaries of each state’s profile, with the report page to read more. Zones were added for filtering.</li>
+        <li>Startup websites and logos were taken from each company’s own site. Autogon AI’s site didn’t load and Reforest AI has no site, so they show initials.</li>
+        <li>Global and continental figures come from sources the report cites: Oxford Insights, UNESCO RAM, OECD, Cybernews, the World Justice Project and others.</li>
+      </ul>
+    </details>
+  </div>
+</div>
+</div>
+<script src="/assets/vendor/d3.min.js"></script>
+<script src="/assets/data.js"></script>
+<script src="/assets/runtime.js"></script>
+<script src="/assets/ng-core.js"></script>
+<script src="/assets/ng-draw.js"></script>
+</body>
+</html>

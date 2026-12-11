@@ -1,0 +1,46 @@
+[
+  {
+    "country": "South Africa",
+    "governance": 4,
+    "infrastructure": 4,
+    "talent": 4,
+    "research": 5,
+    "investment": 4,
+    "enterprise": 4,
+    "overall": 4.2,
+    "oxford_rank": 67
+  },
+  {
+    "country": "Egypt",
+    "governance": 5,
+    "infrastructure": 4,
+    "talent": 4,
+    "research": 4,
+    "investment": 4,
+    "enterprise": 3,
+    "overall": 4.0,
+    "oxford_rank": 51
+  },
+  {
+    "country": "Kenya",
+    "governance": 4,
+    "infrastructure": 3,
+    "talent": 4,
+    "research": 3,
+    "investment": 3,
+    "enterprise": 4,
+    "overall": 3.5,
+    "oxford_rank": 65
+  },
+  {
+    "country": "Nigeria",
+    "governance": 4,
+    "infrastructure": 2,
+    "talent": 4,
+    "research": 3,
+    "investment": 3,
+    "enterprise": 2,
+    "overall": 3.0,
+    "oxford_rank": 72
+  }
+]
